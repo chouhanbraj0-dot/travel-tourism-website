@@ -1,0 +1,68 @@
+body{
+font-family: Arial;
+margin:0;
+background: url('image/dst.jpg') no-repeat center center fixed;
+background-size: cover;
+}
+
+header{
+background:#0099cc;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+.container{
+padding:20px;
+text-align:center;
+}
+
+img{
+width:300px;
+height:200px;
+margin:10px;
+border-radius:10px;
+}
+
+form{
+width:300px;
+margin:auto;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+background:#0099cc;
+color:white;
+border:none;
+padding:10px;
+width:100%;
+font-size:18px;
+}
+
+p{
+color:#000000;
+font-size:16px;
+line-height:1.6;
+}

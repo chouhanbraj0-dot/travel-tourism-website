@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Submissions</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .contact-item {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 10px 0;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+  }
+  .contact-item h3 {
+    margin-top: 0;
+    color: #333;
+  }
+  .contact-item p {
+    margin: 5px 0;
+    color: #555;
+  }
+  .timestamp {
+    font-size: 0.9em;
+    color: #999;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Contact Form Submissions</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="contact.html">Back to Contact</a>
+</nav>
+
+<div class="container">
+
+<h2>All Messages Received:</h2>
+<div id="contacts">Loading...</div>
+
+<script>
+  fetch('/get-contacts')
+    .then(response => response.json())
+    .then(data => {
+      const contactsDiv = document.getElementById('contacts');
+      if (data.length === 0) {
+        contactsDiv.innerHTML = '<p>No messages yet.</p>';
+        return;
+      }
+      
+      let html = '';
+      data.forEach(contact => {
+        html += `
+          <div class="contact-item">
+            <h3>${contact.name}</h3>
+            <p><strong>Email:</strong> ${contact.email}</p>
+            <p><strong>Message:</strong> ${contact.message}</p>
+            <p class="timestamp">Received: ${contact.timestamp}</p>
+          </div>
+        `;
+      });
+      contactsDiv.innerHTML = html;
+    })
+    .catch(error => {
+      document.getElementById('contacts').innerHTML = '<p>Error loading messages.</p>';
+    });
+</script>
+
+</div>
+
+</body>
+</html>

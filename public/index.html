@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Travel Tourism</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+  }
+  
+  .hero h1 {
+    font-size: 3em;
+    margin: 0;
+  }
+  
+  .hero p {
+    font-size: 1.3em;
+    margin-top: 10px;
+  }
+  
+  .destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+  }
+  
+  .destination-card {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .destination-card:hover {
+    transform: translateY(-10px);
+  }
+  
+  .destination-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+  
+  .destination-info {
+    padding: 20px;
+    background: white;
+  }
+  
+  .destination-info h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.5em;
+  }
+  
+  .destination-info p {
+    color: #666;
+    margin: 0;
+  }
+  
+  .btn {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+  }
+  
+  .btn:hover {
+    background-color: #45a049;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Travel and Tourism</h1>
+<p>Explore the World With Us</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="destinations.html">Destinations</a>
+<a href="gallery.html">Gallery</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="hero">
+<h1>Welcome to Paradise</h1>
+<p>Discover amazing travel destinations around the world</p>
+</div>
+
+<div class="container">
+<h2>Featured Destinations</h2>
+
+<div class="destinations-grid">
+  <div class="destination-card">
+    <img src="image/goa.jpg" alt="Goa">
+    <div class="destination-info">
+      <h3>Goa</h3>
+      <p>Experience beautiful beaches, vibrant nightlife, and Portuguese architecture. Perfect for a relaxing beach getaway.</p>
+      <a href="destinations.html" class="btn">Explore Goa</a>
+    </div>
+  </div>
+  
+  <div class="destination-card">
+    <img src="image/jaipur.jpg" alt="Jaipur">
+    <div class="destination-info">
+      <h3>Jaipur</h3>
+      <p>Discover the Pink City with magnificent forts, palaces, and rich cultural heritage. A blend of tradition and modernity.</p>
+      <a href="destinations.html" class="btn">Explore Jaipur</a>
+    </div>
+  </div>
+  
+  <div class="destination-card">
+    <img src="image/manali.jpg" alt="Manali">
+    <div class="destination-info">
+      <h3>Manali</h3>
+      <p>Adventure awaits in the Himalayas with stunning mountain views, trekking, and serene nature. A paradise for adventure lovers.</p>
+      <a href="destinations.html" class="btn">Explore Manali</a>
+    </div>
+  </div>
+</div>
+
+<h2 style="text-align: center; margin-top: 50px;">Ready to Explore?</h2>
+<p style="text-align: center;">Browse our destinations, view our gallery, or contact us for custom travel packages.</p>
+
+</div>
+
+</body>
+</html>
